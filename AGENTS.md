@@ -1,15 +1,5 @@
 # Release instructions
 
-## Before a release
-
-1. Make sure that [release.yml](.github/workflows/release.yml) is on the default branch.
-2. Use a GitHub CLI account with write access to `grisp/rebar3_grisp`.
-3. Make sure that CI passed for the commit on the default branch.
-4. Make sure that Hex Workload Identity uses `grisp/rebar3_grisp`, `release.yml`, and the `release` environment.
-
-The GitHub `release` environment supplies the `RELEASE_SIGNING_KEY` secret and the `RELEASE_SIGNING_EMAIL` variable.
-The `RELEASE_GPG_KEY_PASSPHRASE` secret supplies the passphrase for a protected key.
-
 ## Send a release request
 
 1. Replace `X.Y.Z` with the version that the user gives.
